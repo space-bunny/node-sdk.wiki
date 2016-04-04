@@ -31,6 +31,7 @@ var connectionParams = {
 ### Secure connection
 
 If you want to connect using an encrypted channel, you must enable SSL and provide the client and CA certificates path.
+Default port for AMQPS connections is 5671.
 
 ```javascript
 var connectionParams = {
@@ -101,3 +102,6 @@ amqpClient.publish('data', payload, publishOpts).then(function(res) {
 ```
 
 The platform can manage the sending and receiving of data in any format. The default format is JSON.
+
+## Stream
+
