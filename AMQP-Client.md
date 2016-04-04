@@ -59,7 +59,25 @@ When a message is sent on the inbox channel of the current device, the `callback
 var messageCallback = function(content, field, properties) {
   console.log(content);
 };
-var receiveOpts = {};
+amqpClient.onReceive(messageCallback).then(function(res) {
+  console.log('Start receiving..');
+}).catch(function(reason) {
+  console.error(reason);
+});
+```
+
+### Receive options
+
+It is possible to specify some options to modify message reception behaviour:
+
+- `noAck` (default true): the broker won't expect an acknowledgement of messages delivered
+- `discardFromApi` (default false): causes the SDK to filter out messages published through APIs (or WEB UI) or generally sent directly through Space Bunny's platform.
+- `discardMine` (default false): causes the SDK to filter out auto-messages i.e. messages sent from this device and, for some reason, returned to the sender. This can happen in some particular situation such as when using m2m groups.
+- `allUpTo` (default true): all outstanding messages prior to and including the given message shall be considered acknowledged. If false, or omitted, only the message supplied is acknowledged.
+- `requeue` (default false): if is truthy, the server will try to put the message or messages back on the queue or queues from which they came.
+
+```javascript
+var receiveOpts = { ... };
 amqpClient.onReceive(messageCallback, receiveOpts).then(function(res) {
   console.log('Start receiving..');
 }).catch(function(reason) {
