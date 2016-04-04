@@ -84,3 +84,20 @@ amqpClient.onReceive(messageCallback, receiveOpts).then(function(res) {
   console.error(reason);
 });
 ```
+
+## Send messages
+
+`publish` function takes two mandatory arguments (channel's name and payload) and a variety of options: 
+- `withConfirm` (default false): when set to true this requires Space Bunny's platform to confirm the receipt of the message. This is useful when message delivery assurance is mandatory for your use case.
+
+```javascript
+var payload = { some: 'json' };
+var publishOpts = { ... };
+amqpClient.publish('data', payload, publishOpts).then(function(res) {
+  console.log('Message sent!');
+}).catch(function(reason) {
+ console.error(reason);
+});
+```
+
+The platform can manage the sending and receiving of data in any format. The default format is JSON.
