@@ -7,4 +7,4 @@ With SpaceBunny you exchange messages on channels that can be connected with plu
 You always have a real time picture of your devices’ state, and can remotely control them with ease.
 5. SpaceBunny is an open platform, you can use our SDK and APIs to customize  the way your data is handled and visualized.
 
-For more detailed information please refer to [Space Bunny online documentation]()
+For more detailed information please refer to [Space Bunny online documentation]().
