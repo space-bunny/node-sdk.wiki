@@ -1,4 +1,4 @@
-## Import AMQP Client
+## Import MQTT Client
 
 ```javascript
 var MqttClient = require('spacebunny').MqttClient;
