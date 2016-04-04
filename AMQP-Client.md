@@ -23,3 +23,17 @@ var connectionParams = {
   channels: [ 'data', 'alarms' ]
 };
 ```
+
+### Secure connection
+
+If you want to connect using an encrypted channel, you must enable SSL and provide the client and CA certificates path.
+
+```
+var connectionParams = {
+  apiKey: 'your-api-key',
+  ssl: true,
+  ca: '/path/to/ca_certificate.pem',
+  cert: '/path/to/client_certificate.pem',
+  key: '/path/to/client_key.pem'
+};
+```
