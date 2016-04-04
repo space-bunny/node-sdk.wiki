@@ -1,7 +1,7 @@
 Before looking at examples, let’s go over some Platform’s basic concepts to help you getting started in no time.
 
 # Devices
-“Devices” are the entities, either physical or virtual, that can send data. 
+Devices are the entities, either physical or virtual, that can send data. 
 A Device has also an ‘inbox’ through which it can receive messages from the outside.
 # Channels
 A channel is a semantic representation of a data stream, that can be selectively enabled for a given device. You can think of them as conversation topics on which you can enable specific functionalities through our Plugins system.
