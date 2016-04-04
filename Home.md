@@ -2,7 +2,8 @@
 
 Read more info:
 
-* The Basics
+* [Before You Start](https://github.com/space-bunny/node-sdk/wiki/Before-You-Start)
+* [The Basics](https://github.com/space-bunny/node-sdk/wiki/The-Basics)
 * AMQP Client
 * STOMP Client
 * MQTT Client
