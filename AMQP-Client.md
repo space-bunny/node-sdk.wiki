@@ -11,7 +11,7 @@ Once everything is set up get your device's API key from Space Bunny's web appli
 
 You can also provide the endpointUrl key to use a different endpoint, default points to our [Demo Application](http://api.demo.spacebunny.io).
 
-You can also provide full manual configuration, all information can be retrieved from the 'SHOW CONFIGURATION' view on Space Bunny web interface. With the following configuration the SDK will not contact the endpoint for configurations but immediately tries to connect the device:
+You can also provide full manual configuration, all information can be retrieved from the 'SHOW CONFIGURATION' view on Space Bunny web interface. With the following configuration the SDK will not contact the endpoint for configurations but immediately attempt device connection:
 
 ```
 var connectionParams = {
