@@ -4,6 +4,9 @@ Read more info:
 
 * [Before You Start](https://github.com/space-bunny/node-sdk/wiki/Before-You-Start)
 * [The Basics](https://github.com/space-bunny/node-sdk/wiki/The-Basics)
-* AMQP Client
-* STOMP Client
-* MQTT Client
+* [AMQP Client](https://github.com/space-bunny/node-sdk/wiki/AMQP-Client)
+* [AMQP Stream Client](https://github.com/space-bunny/node-sdk/wiki/AMQP-Stream-Client)
+* [MQTT Client](https://github.com/space-bunny/node-sdk/wiki/MQTT-Client)
+* [MQTT Stream Client](https://github.com/space-bunny/node-sdk/wiki/MQTT-Stream-Client)
+* [STOMP Client](https://github.com/space-bunny/node-sdk/wiki/STOMP-Client)
+* [STOMP Stream Client](https://github.com/space-bunny/node-sdk/wiki/STOMP-Stream-Client)
