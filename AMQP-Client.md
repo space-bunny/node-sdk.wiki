@@ -52,4 +52,17 @@ At this point the SDK is auto-configured and ready to use. Configurations are au
 
 ## Receive messages
 
-When a message is sent on the inbox channel of the current device, the `callback` function will bel called
+When a message is sent on the inbox channel of the current device, the `callback` function will be called.
+
+```javascript
+// callback called when a message is received
+var messageCallback = function(content, field, properties) {
+  console.log(content);
+};
+var receiveOpts = {};
+amqpClient.onReceive(messageCallback, receiveOpts).then(function(res) {
+  console.log('Start receiving..');
+}).catch(function(reason) {
+  console.error(reason);
+});
+```
