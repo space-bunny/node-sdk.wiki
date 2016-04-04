@@ -102,6 +102,3 @@ amqpClient.publish('data', payload, publishOpts).then(function(res) {
 ```
 
 The platform can manage the sending and receiving of data in any format. The default format is JSON.
-
-## Stream
-
