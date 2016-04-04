@@ -1,6 +1,6 @@
 With SpaceBunny you exchange messages on channels that can be connected with plugins that enable specific features while handling your data.
 
-![Space Bunny Architecture](https://drive.google.com/file/d/0B-ifvGgm_bESb1BhbGtNRnc4UHM/view?usp=sharing)
+![Space Bunny Architecture](https://drive.google.com/file/d/0B-ifvGgm_bESb1BhbGtNRnc4UHM/view)
 
 1. Connect any device with an Internet connection. It’ll be able to send and receive data at any time.
 2. The messages are queued and  delivered as soon as possible. Even when the device is offline, we make sure that no packet is lost.
