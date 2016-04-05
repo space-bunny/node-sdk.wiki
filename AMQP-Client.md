@@ -31,7 +31,7 @@ var connectionParams = {
 ### Secure connection
 
 If you want to connect using an encrypted channel, you must enable SSL and provide the client and CA certificates path.
-Default port for AMQPS connections is 5671.
+Default port for AMQPS connections is 5671. Certificates paths are not mandatory, if not provided the platform just creates an encrypted communication channel without peer verification.
 
 ```javascript
 var connectionParams = {
