@@ -61,7 +61,7 @@ At this point the SDK is auto-configured and ready to use. Configurations are au
 
 A stream client can listen for messages coming from multiple `hooks`, each hook has different parameters:
 - `stream`: is the stream name. See details on [Space Bunny online documentation]()
-- `cache` (default true): when is true the stream client is bound to an existing queue that contains a single copy of the last N messages
+- `cache` (default true): when is true the stream client is bound to an existing queue that contains a single copy of the last N messages. When it's false, stream messages are received in a new temporary queue, parallel to the stream cache queue. Multiple parallel temporary queue can be attached to the same stream. Attaching multiple clients to the same cached stream can help to consume messages at a higher rate.
 - `callback`: function called when a message is received
 
 ```javascript
@@ -71,7 +71,7 @@ var messageCallback = function(content, field, properties) {
 };
 var streamHooks = [
   { stream: 'stream-name', callback: messageCallback },
-  { stream: 'stream-name-2', callback: messageCallback }
+  { stream: 'stream-name-2', cache: false, callback: messageCallback }
 ];
 var streamClient = new AmqpStreamClient(connectionParams);
 streamClient.streamFrom(streamHooks).then(function(res) {
