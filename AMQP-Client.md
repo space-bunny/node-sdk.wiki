@@ -83,8 +83,12 @@ It is possible to specify some options to modify message reception behaviour:
 
 ```javascript
 var receiveOpts = { ... };
-amqpClient.onReceive(messageCallback, receiveOpts).then(function(res) {
-  console.log('Start receiving..');
+amqpClient.connect().then(function() {
+  amqpClient.onReceive(messageCallback, receiveOpts).then(function(res) {
+    console.log('Start receiving..');
+  }).catch(function(reason) {
+    console.error(reason);
+  });
 }).catch(function(reason) {
   console.error(reason);
 });
@@ -98,11 +102,16 @@ amqpClient.onReceive(messageCallback, receiveOpts).then(function(res) {
 ```javascript
 var payload = { some: 'json' };
 var publishOpts = { ... };
-amqpClient.publish('data', payload, publishOpts).then(function(res) {
-  console.log('Message sent!');
+amqpClient.connect().then(function() {
+  amqpClient.publish('data', payload, publishOpts).then(function(res) {
+    console.log('Message sent!');
+  }).catch(function(reason) {
+   console.error(reason);
+  });
 }).catch(function(reason) {
  console.error(reason);
 });
+
 ```
 
 The platform can manage the sending and receiving of data in any format. The default format is JSON.
