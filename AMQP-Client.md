@@ -7,13 +7,13 @@ var AmqpClient = require('spacebunny').AmqpClient;
 ## Connection parameters
 
 Prerequisites: you must have created a device through the Space Bunny's web interface. You also have at least one enabled channel, e.g. 'data' (name is not mandatory, but we'll use this for our example). See our [Getting Started]() for a quick introduction to Space Bunny's base concepts.
-Once everything is set up get your device's API key from Space Bunny's web application: on the web interface, go to devices section and create or pick an existing device. Click on the 'SHOW CONFIGURATION' link, copy the API key and substitute it here:
+Once everything is set up get your device's Device key from Space Bunny's web application: on the web interface, go to devices section and create or pick an existing device. Click on the 'SHOW CONFIGURATION' link, copy the Device key and substitute it here:
 
 ```javascript
-var connectionParams = { apiKey: 'your-api-key' };
+var connectionParams = { deviceKey: 'your-device-key' };
 ```
 
-You can also provide the endpointUrl key to use a different endpoint, default points to our [Demo Application](http://api.demo.spacebunny.io).
+You can also provide the endpointUrl key to use a different endpoint, default points to our [Live Application](http://api.spacebunny.io).
 
 You can also provide full manual configuration, all information can be retrieved from the 'SHOW CONFIGURATION' view on Space Bunny web interface. With the following configuration the SDK will not contact the endpoint for configurations.
 
@@ -35,7 +35,7 @@ Default port for AMQPS connections is 5671. Certificates paths are not mandatory
 
 ```javascript
 var connectionParams = {
-  apiKey: 'your-api-key',
+  deviceKey: 'your-device-key',
   tls: true,
   ca: '/path/to/ca_certificate.pem',
   cert: '/path/to/client_certificate.pem',
