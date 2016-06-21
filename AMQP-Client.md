@@ -30,13 +30,13 @@ var connectionParams = {
 
 ### Secure connection
 
-If you want to connect using an encrypted channel, you must enable SSL and provide the client and CA certificates path.
+If you want to connect using an encrypted channel, you must enable TLS and provide the client and CA certificates path.
 Default port for AMQPS connections is 5671. Certificates paths are not mandatory, if not provided the platform just creates an encrypted communication channel without peer verification.
 
 ```javascript
 var connectionParams = {
   apiKey: 'your-api-key',
-  ssl: true,
+  tls: true,
   ca: '/path/to/ca_certificate.pem',
   cert: '/path/to/client_certificate.pem',
   key: '/path/to/client_key.pem'
@@ -60,8 +60,12 @@ When a message is sent on the inbox channel of the current device, the `callback
 var messageCallback = function(content, field, properties) {
   console.log(content);
 };
-amqpClient.onReceive(messageCallback).then(function(res) {
-  console.log('Start receiving..');
+amqpClient.connect().then(function() {
+  amqpClient.onReceive(messageCallback).then(function(res) {
+    console.log('Start receiving..');
+  }).catch(function(reason) {
+    console.error(reason);
+  });
 }).catch(function(reason) {
   console.error(reason);
 });
