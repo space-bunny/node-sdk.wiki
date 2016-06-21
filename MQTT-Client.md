@@ -86,7 +86,7 @@ mqttClient.connect().then(function() {
     console.error(reason);
   });
 }).catch(function(reason) {
- console.error(reason);
+  console.error(reason);
 });
 ```
 
@@ -105,7 +105,7 @@ mqttClient.connect().then(function() {
    console.error(reason);
   });
 }).catch(function(reason) {
- console.error(reason);
+  console.error(reason);
 });
 ```
 
