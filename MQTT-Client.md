@@ -35,7 +35,7 @@ Default port for MQTTS connections is 8883. Certificates paths are not mandatory
 
 ```javascript
 var connectionParams = {
-  apiKey: 'your-api-key',
+  deviceKey: 'your-device-key',
   tls: true,
   ca: '/path/to/ca_certificate.pem',
   cert: '/path/to/client_certificate.pem',
