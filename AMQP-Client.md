@@ -103,7 +103,9 @@ amqpClient.connect().then(function() {
 var payload = { some: 'json' };
 var publishOpts = { ... };
 amqpClient.connect().then(function() {
-  amqpClient.publish('data', payload, publishOpts).then(function(res) {
+  // Select a channel or you can use amqpClient.channels() to get the complete channels' list
+  var channel = 'data';
+  amqpClient.publish(channel, payload, publishOpts).then(function(res) {
     console.log('Message sent!');
   }).catch(function(reason) {
    console.error(reason);
