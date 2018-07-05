@@ -24,7 +24,22 @@ var connectionParams = {
   host: 'hostname',
   port: 1883, // default for MQTT
   vhost: 'organization-id',
-  channels: [ 'data', 'alarms' ]
+  channels: [ 'data', 'alarms' ],
+  endpoint: {
+    host: 'api.spacebunny.io',
+    port: 3000
+  }
+};
+```
+
+You can also customize endpoint passing a complete URL:
+
+```javascript
+var connectionParams = {
+  deviceId: 'device-id',
+  endpoint: {
+    url: 'http://mycustomendpoint.com'
+  }
 };
 ```
 
