@@ -114,7 +114,7 @@ amqpClient.connect().then(function() {
 `publish` function takes two mandatory arguments (channel's name and payload) and a variety of options: 
 - `withConfirm` (default false): when set to true this requires Space Bunny's platform to confirm the receipt of the message. This is useful when message delivery assurance is mandatory for your use case.
 - `topic` (default null): when present the message will be published appending topic to the default routing key.
-- `routingKey` (default null): when present the message will be published ovverriding the routing key with this paramter.
+- `routingKey` (default null): when present the message will be published ovverriding the routing key with this parameter.
 
 ```javascript
 var payload = { some: 'json' };
