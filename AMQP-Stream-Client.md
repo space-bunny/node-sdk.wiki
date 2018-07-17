@@ -63,6 +63,8 @@ A stream client can listen for messages coming from multiple `hooks`, each hook 
 - `stream`: is the stream name. See details on [Space Bunny online documentation]()
 - `cache` (default true): when is true the stream client is bound to an existing queue that contains a single copy of the last N messages. Attaching multiple clients to the same cached stream can help to consume messages at a higher rate. When cache is false, stream messages are received in a new temporary queue, parallel to the stream cache queue. Multiple parallel temporary queues can be attached to the same stream, it can be useful when the same data stream is addressed to different consumers.
 - `callback`: function called when a message is received
+- `topic`: the stream client will listen for messages appending topic to the default binding key
+- `routingKey`: the stream client will listen for messages ovverriding the binding key with this parameter
 
 ```javascript
 // callback called when a message is received
